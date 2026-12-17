@@ -1,0 +1,94 @@
+{
+ "username": "m-khujnare2005",
+ "name": "MANTHAN",
+ "role": "B.Tech CSE (Cyber Security) | SOC, AI/ML & software",
+ "location": "Nagpur, India",
+ "about": [
+  [
+   "Building an AI-driven SOC Analyst platform",
+   "now"
+  ],
+  [
+   "Paper abstract accepted at ICIF 2026",
+   "2026"
+  ],
+  [
+   "SOC Intern at TriosCyber",
+   "Sep 2026"
+  ],
+  [
+   "Cyber Security intern at Cryptonic Area",
+   "Jul 2026"
+  ],
+  [
+   "Started B.Tech CSE (Cyber Security) at SVPCET",
+   "2023"
+  ]
+ ],
+ "stack": [
+  "Python",
+  "C",
+  "C++",
+  "HTML5",
+  "CSS",
+  "JavaScript",
+  "React",
+  "FastAPI",
+  "Flask",
+  "MongoDB",
+  "SQLite",
+  "scikit-learn",
+  "Linux",
+  "Kali Linux",
+  "Git",
+  "GitHub"
+ ],
+ "projects": [
+  {
+   "name": "AI SOC Analyst",
+   "repo": "",
+   "text": "Threat detection, risk scoring, MITRE ATT&CK",
+   "lang": "Python",
+   "tags": [
+    "FastAPI",
+    "React",
+    "ML"
+   ]
+  },
+  {
+   "name": "Web Threat Analyzer",
+   "repo": "Web-Threat-Analyzer",
+   "text": "SSL, security header and WHOIS assessment",
+   "lang": "Python",
+   "tags": [
+    "Flask",
+    "MongoDB"
+   ]
+  },
+  {
+   "name": "USB Threat Detector",
+   "repo": "",
+   "text": "Real-time USB threat detection on Kali Linux",
+   "lang": "Python",
+   "tags": [
+    "Flask",
+    "Socket.IO"
+   ]
+  },
+  {
+   "name": "DSA",
+   "repo": "DSA",
+   "text": "Data structures and algorithms practice",
+   "lang": "C++",
+   "tags": [
+    "DSA",
+    "C++"
+   ]
+  }
+ ],
+ "links": {
+  "GitHub": "https://github.com/{user}",
+  "LinkedIn": "https://www.linkedin.com/in/manthan-khujnare-17bb11291",
+  "Email": "mailto:manthankhujnare18@gmail.com"
+ }
+}
